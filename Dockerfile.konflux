@@ -1,2 +1,2 @@
-FROM registry.redhat.io/openshift4/ose-oauth-proxy@sha256:73c9abe3d6d7a47fe80939214081f978d570dbb4d1cf0d4550bae6fd6330e3c2
+FROM registry.redhat.io/openshift4/ose-oauth-proxy@sha256:335282da598d380f95d06ee12eec582ca4a5dd2bd6938cf9cfd47886acd116ea
 RUN echo "Hello, World!"
